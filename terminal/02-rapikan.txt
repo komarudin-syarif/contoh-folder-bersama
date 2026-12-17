@@ -1,0 +1,22 @@
+root@lab-tkj:/srv/bersama# mkdir -p kelas-x-tkj-1/kelompok-a kelas-x-tkj-2/kelompok-b acara/class-meeting arsip
+root@lab-tkj:/srv/bersama# mv 'tugas/laporan subnet A.txt' kelas-x-tkj-1/kelompok-a/laporan-subnet.txt
+root@lab-tkj:/srv/bersama# mv 'baru (3)/laporan subnet B FINAL.txt' kelas-x-tkj-2/kelompok-b/laporan-subnet.txt
+root@lab-tkj:/srv/bersama# mv topologi-x-tkj-2.txt kelas-x-tkj-2/topologi.txt
+root@lab-tkj:/srv/bersama# mv foto/IMG_0012.jpg foto/daftar-hadir.txt acara/class-meeting/
+root@lab-tkj:/srv/bersama# cp -p 'tugas/laporan subnet A (1).txt' arsip/laporan-subnet-A-salinan-2026-11-03.txt
+root@lab-tkj:/srv/bersama# rm 'tugas/laporan subnet A (1).txt' && rmdir tugas 'baru (3)' foto
+root@lab-tkj:/srv/bersama# find . | sort
+.
+./acara
+./acara/class-meeting
+./acara/class-meeting/IMG_0012.jpg
+./acara/class-meeting/daftar-hadir.txt
+./arsip
+./arsip/laporan-subnet-A-salinan-2026-11-03.txt
+./kelas-x-tkj-1
+./kelas-x-tkj-1/kelompok-a
+./kelas-x-tkj-1/kelompok-a/laporan-subnet.txt
+./kelas-x-tkj-2
+./kelas-x-tkj-2/kelompok-b
+./kelas-x-tkj-2/kelompok-b/laporan-subnet.txt
+./kelas-x-tkj-2/topologi.txt
