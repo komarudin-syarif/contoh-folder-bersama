@@ -1,0 +1,19 @@
+siswa3@lab-tkj:/srv/bersama$ id
+uid=1003(siswa3) gid=1003(siswa3) groups=1003(siswa3),1006(kelas-x-tkj-2)
+siswa3@lab-tkj:/srv/bersama$ touch kelas-x-tkj-2/kelompok-b/catatan-uji.txt && ls -l kelas-x-tkj-2/kelompok-b/
+total 4
+-rw-rw-r-- 1 siswa3 kelas-x-tkj-2  0 Dec 18 00:54 catatan-uji.txt
+-rw-rw-r-- 1 root   kelas-x-tkj-2 40 Nov  3 07:15 laporan-subnet.txt
+siswa3@lab-tkj:/srv/bersama$ touch kelas-x-tkj-1/kelompok-a/coba.txt
+touch: cannot touch 'kelas-x-tkj-1/kelompok-a/coba.txt': Permission denied
+siswa3@lab-tkj:/srv/bersama$ rm kelas-x-tkj-1/kelompok-a/laporan-subnet.txt
+rm: cannot remove 'kelas-x-tkj-1/kelompok-a/laporan-subnet.txt': Permission denied
+siswa3@lab-tkj:/srv/bersama$ head -1 kelas-x-tkj-1/kelompok-a/laporan-subnet.txt
+Laporan praktikum subnetting kelompok A
+siswa1@lab-tkj:/srv/bersama$ echo 'revisi bagian 2' >> kelas-x-tkj-1/kelompok-a/laporan-subnet.txt && tail -1 kelas-x-tkj-1/kelompok-a/laporan-subnet.txt
+revisi bagian 2
+siswa1@lab-tkj:/srv/bersama$ touch BACA-SAYA-palsu.txt
+touch: cannot touch 'BACA-SAYA-palsu.txt': Permission denied
+siswa1@lab-tkj:/srv/bersama$ ls -l kelas-x-tkj-1/kelompok-a/
+total 4
+-rw-rw-r-- 1 root kelas-x-tkj-1 56 Dec 18 00:54 laporan-subnet.txt

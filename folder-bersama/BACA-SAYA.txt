@@ -1,0 +1,7 @@
+FOLDER BERSAMA LAB TKJ — ATURAN PENYIMPANAN
+1. Simpan tugas di folder kelasmu: kelas-x-tkj-1/ atau kelas-x-tkj-2/, lalu folder kelompokmu.
+2. Nama berkas: huruf kecil, pakai tanda hubung, tanpa spasi. Contoh: laporan-subnet.txt
+3. Kamu hanya bisa mengubah folder kelasmu sendiri. Folder kelas lain bisa dibaca, tidak bisa diubah.
+4. Foto dan berkas acara: minta operator lab (akun oplab) menaruhnya di acara/.
+5. Jangan menyimpan kata sandi atau data pribadi teman di sini.
+Pertanyaan: hubungi operator lab (akun oplab).
