@@ -1,0 +1,31 @@
+root@lab-tkj:~# cd /srv/bersama
+root@lab-tkj:/srv/bersama# pwd
+/srv/bersama
+root@lab-tkj:/srv/bersama# ls -la
+total 24
+drwxrwxrwx 5 root root 4096 Dec 18 00:54 .
+drwxr-xr-x 1 root root 4096 Dec 18 00:54 ..
+drwxrwxrwx 2 root root 4096 Nov  3 07:15 baru (3)
+drwxrwxrwx 2 root root 4096 Nov  3 07:15 foto
+-rwxrwxrwx 1 root root   27 Nov  3 07:15 topologi-x-tkj-2.txt
+drwxrwxrwx 2 root root 4096 Nov  3 07:15 tugas
+root@lab-tkj:/srv/bersama# find . -type f | sort
+./baru (3)/laporan subnet B FINAL.txt
+./foto/IMG_0012.jpg
+./foto/daftar-hadir.txt
+./topologi-x-tkj-2.txt
+./tugas/laporan subnet A (1).txt
+./tugas/laporan subnet A.txt
+root@lab-tkj:/srv/bersama# find . -perm -o+w -type f | wc -l
+6
+root@lab-tkj:/srv/bersama# du -sh ./*
+8.0K	./baru (3)
+12K	./foto
+4.0K	./topologi-x-tkj-2.txt
+12K	./tugas
+root@lab-tkj:/srv/bersama# ls -l tugas/
+total 8
+-rwxrwxrwx 1 root root 40 Nov  3 07:15 laporan subnet A (1).txt
+-rwxrwxrwx 1 root root 40 Nov  3 07:15 laporan subnet A.txt
+root@lab-tkj:/srv/bersama# cmp 'tugas/laporan subnet A.txt' 'tugas/laporan subnet A (1).txt' && echo SAMA
+SAMA
