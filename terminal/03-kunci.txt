@@ -1,0 +1,18 @@
+root@lab-tkj:/srv/bersama# id siswa1; id siswa3
+uid=1001(siswa1) gid=1001(siswa1) groups=1001(siswa1),1005(kelas-x-tkj-1)
+uid=1003(siswa3) gid=1003(siswa3) groups=1003(siswa3),1006(kelas-x-tkj-2)
+root@lab-tkj:/srv/bersama# chown -R root:kelas-x-tkj-1 kelas-x-tkj-1 && chown -R root:kelas-x-tkj-2 kelas-x-tkj-2
+root@lab-tkj:/srv/bersama# chown -R oplab:pengurus acara arsip
+root@lab-tkj:/srv/bersama# find . -mindepth 1 -type d -exec chmod 2775 {} + && find . -type f -exec chmod 664 {} +
+root@lab-tkj:/srv/bersama# chown root:root . && chmod 755 .
+root@lab-tkj:/srv/bersama# ls -ld . kelas-x-tkj-1 kelas-x-tkj-2 acara arsip
+drwxr-xr-x 6 root  root          4096 Dec 18 00:54 .
+drwxrwsr-x 3 oplab pengurus      4096 Dec 18 00:54 acara
+drwxrwsr-x 2 oplab pengurus      4096 Dec 18 00:54 arsip
+drwxrwsr-x 3 root  kelas-x-tkj-1 4096 Dec 18 00:54 kelas-x-tkj-1
+drwxrwsr-x 3 root  kelas-x-tkj-2 4096 Dec 18 00:54 kelas-x-tkj-2
+root@lab-tkj:/srv/bersama# ls -l kelas-x-tkj-1/kelompok-a
+total 4
+-rw-rw-r-- 1 root kelas-x-tkj-1 40 Nov  3 07:15 laporan-subnet.txt
+root@lab-tkj:/srv/bersama# stat -c '%A %a %U:%G %n' kelas-x-tkj-2
+drwxrwsr-x 2775 root:kelas-x-tkj-2 kelas-x-tkj-2
